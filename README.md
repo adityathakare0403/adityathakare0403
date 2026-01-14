@@ -1,16 +1,17 @@
-## Hi there 👋
+# Aditya Ashok Thakare 👋
+**Software Engineer | Backend + Full-Stack (Spring Boot, React, Postgres) | Distributed Systems + Reliability**
 
-<!--
-**adityathakare0403/adityathakare0403** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build production-grade systems with clean architecture, strong testing, and real-world engineering tradeoffs.
 
-Here are some ideas to get you started:
+- 🎓 MS CSE @ **SUNY Buffalo** (GPA: 3.8)
+- 🏦 4 yrs @ **Standard Chartered** (core banking, APIs, messaging, monitoring)
+- 🧩 Built full-stack products with **React/TS + Python** and shipped reliability improvements
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### 🧰 Tech I use
+**Java, SQL, Python, C++, JavaScript/TypeScript**  
+**Spring Boot, React, Postgres, MongoDB, Kafka, Docker, Kubernetes, GitHub Actions**
+
+### 📫 Contact
+- Email: **adityathakare0403@gmail.com**
+- LinkedIn: *https://www.linkedin.com/in/aditya-thakare-990833150/*
